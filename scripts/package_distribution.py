@@ -34,7 +34,7 @@ def image_files(sources: dict[str, Path]) -> tuple[dict[str, Path], dict[str, st
                 runtime['manifest']['path']: runtime['manifest']['sha256']}
     subprocess.run([sys.executable, str(ROOT / 'scripts/check_elf.py'), str(kernel)], check=True)
     files.update({name: path for name, path in sources.items()
-                  if name.startswith('docs/licenses/') or name in ('LICENSE', 'COPYING', 'NOTICE')
+                  if name.startswith(('docs/licenses/', 'docs/images/')) or name in ('LICENSE', 'COPYING', 'NOTICE')
                   or (name.startswith('ThirdParty/') and path.suffix in ('.json', '.md', '.txt'))
                   or name == 'ThirdParty/mime/COPYING'})
     files['README.md'] = sources['docs/IMAGE.md']
