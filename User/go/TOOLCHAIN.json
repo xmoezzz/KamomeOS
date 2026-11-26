@@ -1,0 +1,16 @@
+{
+  "version": "go1.27.4",
+  "target": "linux/arm64",
+  "source": "https://go.dev/dl/",
+  "host_archive": {
+    "filename": "go1.27.4.linux-amd64.tar.gz",
+    "url": "https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz",
+    "bytes": 70680823,
+    "sha256": "7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840"
+  },
+  "notes": [
+    "The upstream compiler, runtime and standard library are unmodified.",
+    "CGO_ENABLED=0; the programs call the guest Linux AArch64 ABI directly.",
+    "The toolchain archive includes the exact runtime and standard-library source."
+  ]
+}

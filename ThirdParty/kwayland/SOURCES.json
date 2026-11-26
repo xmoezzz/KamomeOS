@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "name": "KWayland",
+  "version": "6.3.6",
+  "source": {
+    "url": "https://download.kde.org/stable/plasma/6.3.6/kwayland-6.3.6.tar.xz",
+    "path": "ThirdParty/kwayland/distfiles/kwayland-6.3.6.tar.xz",
+    "bytes": 132804,
+    "sha256": "90368bdf91ae7e26fd3b7e4b2f5f7a4e69b99e94edc14955337191225d93ffd4",
+    "sha512": "5c4bcc18d79cd69e6d1f58a451a6f3b5449d5debb9ca2e36ac8c47b1808ddefaefcfaae2314fdc089129a2b397de85c7a3fdef7c5a6f87fa94d25ea94b4498a7",
+    "checksum_url": "https://download.kde.org/stable/plasma/6.3.6/kwayland-6.3.6.tar.xz.sha256",
+    "independent_recipe_url": "https://raw.githubusercontent.com/alpinelinux/aports/3.22-stable/community/kwayland/APKBUILD"
+  },
+  "patches": [
+    {
+      "path": "ThirdParty/kwayland/patches/0001-frame-legacy-pointer-events.patch",
+      "sha256": "10ee7986015d39f50bc1e654eedadfcda30c9a49fc70a8421f5e9d39c1166d0c",
+      "purpose": "Emit an internal frame after each pre-v5 pointer event, retaining native v5+ protocol batching and guarded QObject lifetime."
+    }
+  ],
+  "changed_sources": {
+    "src/client/pointer.cpp": {
+      "upstream_sha256": "92f4440eba5f767f9c686f2e09c559aa89d794e55d1a1a91b87a863edccbe84c",
+      "patched_sha256": "fd7c1d0ed180ae19f23fa0bc6616c8b5b05b2c1d1d2a97409a613a414777d2cf",
+      "spdx": "LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL"
+    }
+  },
+  "upstream_licenses_directory": "kwayland-6.3.6/LICENSES",
+  "guest_library": "/usr/lib/libKWaylandClient.so.6.3.6",
+  "soname": "libKWaylandClient.so.6"
+}

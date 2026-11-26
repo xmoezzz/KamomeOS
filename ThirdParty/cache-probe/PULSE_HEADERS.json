@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "purpose": "Pinned public development headers for the actual libpulse client regression",
+  "package": "pulseaudio-dev",
+  "version": "17.0-r5",
+  "architecture": "aarch64",
+  "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/community/aarch64/pulseaudio-dev-17.0-r5.apk",
+  "path": "ThirdParty/desktop/distfiles/pulseaudio-dev-17.0-r5.apk",
+  "bytes": 87480,
+  "sha256": "bea54ea24cb1e01b5638494e6903919f45a3f52933d3d3f0949c0f8a7ad8176d",
+  "source_package": "pulseaudio",
+  "source_build_commit": "2a6b4856c0c0acd9145849df274964af70bdcf46",
+  "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/2a6b4856c0c0acd9145849df274964af70bdcf46/community/pulseaudio/APKBUILD",
+  "license": "LGPL-2.1-or-later"
+}

@@ -1,0 +1,20 @@
+Kamome SMP/performance preview update
+
+Apply over an extracted Kamome 0.5 directory, then run:
+
+    bash scripts/apply_smp_update.sh
+    KAMOME_CPUS=4 KAMOME_ACCEL=auto bash scripts/run_desktop.sh
+
+Apple Silicon macOS selects HVF + Cocoa when the installed QEMU exposes HVF.
+Fallback:
+
+    KAMOME_CPUS=4 KAMOME_ACCEL=tcg bash scripts/run_desktop.sh
+
+Scope: up to 4-vCPU process-level SMP. Distinct processes and kernel threads may run concurrently.
+Threads sharing one user address space are not simultaneously scheduled on different CPUs yet.
+The Swift kernel is still serialized by a big-kernel-lock. Qt/QML JIT/cache is enabled by default;
+KWin/Qt rendering is still software-rendered.
+
+This is a preview: host regressions passed, but the new SMP/HVF guest path could not be executed in
+the build container because qemu-system-aarch64 is unavailable there. The previous Kamome 0.5 is the
+fully QEMU-validated baseline.

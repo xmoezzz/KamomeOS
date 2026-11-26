@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kamome Editor
+Comment=Open and save plain text
+Exec=/usr/bin/kamome-tools editor %f
+Icon=accessories-text-editor
+Categories=Utility;TextEditor;
+MimeType=text/plain;
+Terminal=false

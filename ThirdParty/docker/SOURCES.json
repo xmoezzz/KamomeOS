@@ -1,0 +1,304 @@
+{
+  "version": "29.10.1",
+  "archive": "docker-29.10.1.tgz",
+  "url": "https://download.docker.com/linux/static/stable/aarch64/docker-29.10.1.tgz",
+  "sha256_url": "https://download.docker.com/linux/static/stable/aarch64/docker-29.10.1.tgz.sha256",
+  "bytes": 70732729,
+  "sha256": "a38c8a9ef6d17bce07499bfd3a3688542274769dc3b4f75c06ea2705fe65053e",
+  "files": [
+    {
+      "name": "ctr",
+      "bytes": 21954720,
+      "sha256": "a6369ddbce84e1726cf8f4730ca2aed74c9c895c03a4f5b997516b9079d295e9",
+      "type": 2,
+      "machine": 183,
+      "entry": "0x9cf20",
+      "interpreter": false,
+      "loads": [
+        {
+          "address": "0x10000",
+          "filesz": 9247684,
+          "memsz": 9247684,
+          "flags": 5
+        },
+        {
+          "address": "0x8f0000",
+          "filesz": 11826904,
+          "memsz": 11826904,
+          "flags": 4
+        },
+        {
+          "address": "0x1440000",
+          "filesz": 735648,
+          "memsz": 34633088,
+          "flags": 6
+        }
+      ],
+      "go_version": "go1.27.4"
+    },
+    {
+      "name": "runc",
+      "bytes": 14061168,
+      "sha256": "a10943ce47bc222424a675b90a215ca9fbba240c1043b4bbbf230ad6ba52f3de",
+      "type": 3,
+      "machine": 183,
+      "entry": "0x48b180",
+      "interpreter": false,
+      "loads": [
+        {
+          "address": "0x0",
+          "filesz": 4698488,
+          "memsz": 4698488,
+          "flags": 4
+        },
+        {
+          "address": "0x48b180",
+          "filesz": 4181328,
+          "memsz": 4181328,
+          "flags": 5
+        },
+        {
+          "address": "0x897ed0",
+          "filesz": 954432,
+          "memsz": 954672,
+          "flags": 6
+        },
+        {
+          "address": "0x990f20",
+          "filesz": 129552,
+          "memsz": 33964592,
+          "flags": 6
+        }
+      ],
+      "go_version": "go1.27.4"
+    },
+    {
+      "name": "containerd-shim-runc-v2",
+      "bytes": 8061088,
+      "sha256": "54c4d739071199334f373324f578bb63b89810f567cb138802181e40c91a2f71",
+      "type": 2,
+      "machine": 183,
+      "entry": "0x98740",
+      "interpreter": false,
+      "loads": [
+        {
+          "address": "0x10000",
+          "filesz": 3381076,
+          "memsz": 3381076,
+          "flags": 5
+        },
+        {
+          "address": "0x350000",
+          "filesz": 4335864,
+          "memsz": 4335864,
+          "flags": 4
+        },
+        {
+          "address": "0x780000",
+          "filesz": 216768,
+          "memsz": 34032672,
+          "flags": 6
+        }
+      ],
+      "go_version": "go1.27.4"
+    },
+    {
+      "name": "docker-proxy",
+      "bytes": 2753842,
+      "sha256": "034998e1f85079f75ef620d133899631146cf6839bac0127e06fc55fee9fbe9f",
+      "type": 2,
+      "machine": 183,
+      "entry": "0x93560",
+      "interpreter": false,
+      "loads": [
+        {
+          "address": "0x10000",
+          "filesz": 1014660,
+          "memsz": 1014660,
+          "flags": 5
+        },
+        {
+          "address": "0x110000",
+          "filesz": 1371160,
+          "memsz": 1371160,
+          "flags": 4
+        },
+        {
+          "address": "0x260000",
+          "filesz": 71840,
+          "memsz": 320784,
+          "flags": 6
+        }
+      ],
+      "go_version": "go1.27.4"
+    },
+    {
+      "name": "docker-init",
+      "bytes": 664624,
+      "sha256": "ec361e88a6b6c5fb2a8766e67d4c9e0e3639e044b679d221c1ddfe2f6e65d1cd",
+      "type": 2,
+      "machine": 183,
+      "entry": "0x4007c0",
+      "interpreter": false,
+      "loads": [
+        {
+          "address": "0x400000",
+          "filesz": 585684,
+          "memsz": 585684,
+          "flags": 5
+        },
+        {
+          "address": "0x49b420",
+          "filesz": 27052,
+          "memsz": 50904,
+          "flags": 6
+        }
+      ]
+    },
+    {
+      "name": "containerd",
+      "bytes": 36569248,
+      "sha256": "41b08cf35ac6eb46a990fc0d07ee5c959744a62cc8c4721da9c01fb9318eb51d",
+      "type": 2,
+      "machine": 183,
+      "entry": "0xa2fc0",
+      "interpreter": false,
+      "loads": [
+        {
+          "address": "0x10000",
+          "filesz": 15594308,
+          "memsz": 15594308,
+          "flags": 5
+        },
+        {
+          "address": "0xef0000",
+          "filesz": 20012672,
+          "memsz": 20012672,
+          "flags": 4
+        },
+        {
+          "address": "0x2210000",
+          "filesz": 853760,
+          "memsz": 34767880,
+          "flags": 6
+        }
+      ],
+      "go_version": "go1.27.4"
+    },
+    {
+      "name": "dockerd",
+      "bytes": 95063240,
+      "sha256": "0b6d78f6bb3779602834e8d0e79f7beaef60e7474a81345531758d73358645ee",
+      "type": 2,
+      "machine": 183,
+      "entry": "0x2d95500",
+      "interpreter": false,
+      "loads": [
+        {
+          "address": "0x200000",
+          "filesz": 45634780,
+          "memsz": 45634780,
+          "flags": 4
+        },
+        {
+          "address": "0x2d95500",
+          "filesz": 35593744,
+          "memsz": 35593744,
+          "flags": 5
+        },
+        {
+          "address": "0x4f97310",
+          "filesz": 17816,
+          "memsz": 19696,
+          "flags": 6
+        },
+        {
+          "address": "0x4fab8c0",
+          "filesz": 1737232,
+          "memsz": 35752736,
+          "flags": 6
+        }
+      ],
+      "go_version": "go1.27.4"
+    },
+    {
+      "name": "docker",
+      "bytes": 32462211,
+      "sha256": "18ef622cfd90a2790d6eb391e5ec191fe02c80035902b8d14ef1a8e87a9eee7c",
+      "type": 2,
+      "machine": 183,
+      "entry": "0x9ede0",
+      "interpreter": false,
+      "loads": [
+        {
+          "address": "0x10000",
+          "filesz": 11890724,
+          "memsz": 11890724,
+          "flags": 5
+        },
+        {
+          "address": "0xb70000",
+          "filesz": 15636000,
+          "memsz": 15636000,
+          "flags": 4
+        },
+        {
+          "address": "0x1a60000",
+          "filesz": 715648,
+          "memsz": 36871904,
+          "flags": 6
+        }
+      ],
+      "go_version": "go1.27.4"
+    }
+  ],
+  "verification": "SHA-256 matched the checksum published alongside the archive by Docker.",
+  "source_projects": [
+    {
+      "component": "dockerd and docker-proxy",
+      "project": "moby/moby",
+      "revision": "54cd494d0b39abfc7a958fcc876f706271f8b909",
+      "url": "https://github.com/moby/moby/tree/54cd494d0b39abfc7a958fcc876f706271f8b909",
+      "archive_url": "https://codeload.github.com/moby/moby/tar.gz/54cd494d0b39abfc7a958fcc876f706271f8b909"
+    },
+    {
+      "component": "docker",
+      "project": "docker/cli",
+      "version": "29.10.1",
+      "revision_abbreviation": "c48360f",
+      "url": "https://github.com/docker/cli/tree/v29.10.1",
+      "archive_url": "https://codeload.github.com/docker/cli/tar.gz/refs/tags/v29.10.1"
+    },
+    {
+      "component": "containerd, ctr, containerd-shim-runc-v2",
+      "project": "containerd/containerd",
+      "version": "2.4.2",
+      "revision": "b7a25261e029d68978bbf290df0a62fc819b3c51",
+      "url": "https://github.com/containerd/containerd/tree/v2.4.2",
+      "archive_url": "https://codeload.github.com/containerd/containerd/tar.gz/refs/tags/v2.4.2"
+    },
+    {
+      "component": "runc",
+      "project": "opencontainers/runc",
+      "version": "1.5.3",
+      "revision": "46365c62967c76a765a5e347f48f0c7b3b571fe9",
+      "url": "https://github.com/opencontainers/runc/tree/v1.5.3",
+      "archive_url": "https://codeload.github.com/opencontainers/runc/tar.gz/refs/tags/v1.5.3"
+    },
+    {
+      "component": "Go runtime",
+      "project": "golang/go",
+      "version": "1.27.4",
+      "url": "https://github.com/golang/go/tree/go1.27.4",
+      "archive_url": "https://go.dev/dl/go1.27.4.src.tar.gz"
+    },
+    {
+      "component": "docker-init",
+      "project": "krallin/tini",
+      "version": "0.19.0",
+      "revision_abbreviation": "de40ad0",
+      "url": "https://github.com/krallin/tini/tree/v0.19.0",
+      "archive_url": "https://codeload.github.com/krallin/tini/tar.gz/refs/tags/v0.19.0"
+    }
+  ]
+}

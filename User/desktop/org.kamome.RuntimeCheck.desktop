@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kamome Runtime Check
+Comment=Verify the native Qt window, keyboard and pointer
+Exec=/usr/bin/kamome-qt-check
+Icon=utilities-terminal
+Terminal=false
+Categories=System;Utility;
+StartupNotify=true

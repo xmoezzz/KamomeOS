@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kamome Player
+Comment=Play local video files
+Exec=/usr/bin/kamome-tools player %f
+Icon=multimedia-player
+Categories=AudioVideo;Video;Player;
+MimeType=video/mp4;video/x-matroska;video/webm;video/quicktime;video/x-msvideo;
+Terminal=false

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "name": "ffmpeg-dev",
+      "version": "6.1.2-r2",
+      "architecture": "aarch64",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/community/aarch64/ffmpeg-dev-6.1.2-r2.apk",
+      "bytes": 349806,
+      "sha256": "42ecd129decca56fc6fdeafd277ef949418d7b22446302f9f959e59a61a3be71"
+    }
+  ]
+}

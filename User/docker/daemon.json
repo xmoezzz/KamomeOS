@@ -1,0 +1,18 @@
+{
+  "hosts": ["unix:///run/docker.sock"],
+  "group": "",
+  "data-root": "/var/lib/docker",
+  "exec-root": "/run/docker",
+  "pidfile": "/run/docker.pid",
+  "storage-driver": "vfs",
+  "features": {"containerd-snapshotter": false, "cdi": false},
+  "exec-opts": ["native.cgroupdriver=cgroupfs"],
+  "bridge": "none",
+  "iptables": false,
+  "ip6tables": false,
+  "ip-forward": false,
+  "ip-masq": false,
+  "userland-proxy": false,
+  "log-driver": "json-file",
+  "init-path": "/sbin/docker-init"
+}

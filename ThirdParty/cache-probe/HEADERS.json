@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "purpose": "Pinned public development headers for the actual KSharedDataCache guest regression",
+  "package": "kcoreaddons-dev",
+  "version": "6.13.0-r0",
+  "architecture": "aarch64",
+  "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/community/aarch64/kcoreaddons-dev-6.13.0-r0.apk",
+  "path": "ThirdParty/desktop/distfiles/kcoreaddons-dev-6.13.0-r0.apk",
+  "bytes": 83365,
+  "sha256": "39c74c5e609b047c78677043dd444026dc54507b7dd7c0cb36b0e8cdb3e3f3d0",
+  "source_package": "kcoreaddons",
+  "source_build_commit": "d27137ba98af5d9e9ec49e472477d2c5458f6fe3",
+  "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/d27137ba98af5d9e9ec49e472477d2c5458f6fe3/community/kcoreaddons/APKBUILD",
+  "license": "LGPL-2.0-or-later AND (LGPL-2.1-only OR LGPL-3.0-only)"
+}

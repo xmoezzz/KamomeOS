@@ -1,0 +1,1286 @@
+{
+  "schema": 1,
+  "purpose": "Selected exact upstream license texts for pinned desktop binary inputs; not complete corresponding sources or a compliance certification.",
+  "selection": {
+    "qt_release": "6.8.3",
+    "kde_plasma_release": "6.3.6",
+    "projects": [
+      "qt/qtbase",
+      "qt/qtdeclarative",
+      "qt/qtwayland",
+      "KDE/kwin",
+      "KDE/plasma-workspace",
+      "KDE/plasma-desktop",
+      "KDE/breeze"
+    ],
+    "coverage": "All files present in LICENSES/ at the listed release tags. Identical filename/content pairs share one local copy. Other desktop dependency notices and per-file copyright attributions are not exhaustively collected."
+  },
+  "files": [
+    {
+      "path": "ThirdParty/desktop/licenses/AFL-2.1.txt",
+      "bytes": 8948,
+      "sha256": "93bb4f7417aa775bab9026cc3d0af28aeb64451fc5a8ec651876785edd8eaf9b",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/AFL-2.1.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/AFL-2.1.txt",
+          "git_blob_sha1": "011d6d489bca75a655649e477efb3cb06e1c8007"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Apache-2.0.txt",
+      "bytes": 10398,
+      "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Apache-2.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Apache-2.0.txt",
+          "git_blob_sha1": "136d90045663ab0acaeff2a3ecf0013c968de8c9"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Apache-2.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/Apache-2.0.txt",
+          "git_blob_sha1": "136d90045663ab0acaeff2a3ecf0013c968de8c9"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/BSD-2-Clause.txt",
+      "bytes": 1287,
+      "sha256": "24a7109c41c79a79ecfc245fa0c63d60b5a3bc0a08d88a33250a22e8445c2a70",
+      "sources": [
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/BSD-2-Clause.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/BSD-2-Clause.txt",
+          "git_blob_sha1": "baa80b56a292f52ccc9a402cc0956ae3ca587837"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/BSD-3-Clause.txt",
+      "bytes": 1480,
+      "sha256": "e11af671c491efac2f94c1d752bea92f4308ca2450c7d11e582e4b48c40e4de1",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/BSD-3-Clause.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/BSD-3-Clause.txt",
+          "git_blob_sha1": "0741db789ebe3072f97eb7ce97d7b565b1ddaf75"
+        },
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/BSD-3-Clause.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/BSD-3-Clause.txt",
+          "git_blob_sha1": "0741db789ebe3072f97eb7ce97d7b565b1ddaf75"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/BSD-3-Clause.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/BSD-3-Clause.txt",
+          "git_blob_sha1": "0741db789ebe3072f97eb7ce97d7b565b1ddaf75"
+        },
+        {
+          "project": "KDE/breeze",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/BSD-3-Clause.txt",
+          "url": "https://raw.githubusercontent.com/KDE/breeze/v6.3.6/LICENSES/BSD-3-Clause.txt",
+          "git_blob_sha1": "0741db789ebe3072f97eb7ce97d7b565b1ddaf75"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/BSD-4-Clause.txt",
+      "bytes": 1672,
+      "sha256": "83faa0d205c316ce3efeafee465b6a165914fb29595968c08dc6437021b7b6fd",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/BSD-4-Clause.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/BSD-4-Clause.txt",
+          "git_blob_sha1": "965aab0ef12f482d55d215fbf8d10595cf2a9618"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/BSL-1.0.txt",
+      "bytes": 1340,
+      "sha256": "3abd6471b9a9a08d65ce771143f8e278bb4c1aeb10c1c2d476935a6b049653f5",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/BSL-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/BSL-1.0.txt",
+          "git_blob_sha1": "9cc4741747a0f8d7e107a74cae898a69ad25fd21"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Bitstream-Vera.txt",
+      "bytes": 8816,
+      "sha256": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Bitstream-Vera.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Bitstream-Vera.txt",
+          "git_blob_sha1": "df52c1709bea171104d41bf084313ea434858423"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/CC-BY-3.0.txt",
+      "bytes": 19467,
+      "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76",
+      "sources": [
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/CC-BY-3.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/CC-BY-3.0.txt",
+          "git_blob_sha1": "1a16e05564d2aaa880bbe9e506a0a0226d8742cc"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/CC0-1.0.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/CC0-1.0.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/CC0-1.0.txt",
+          "git_blob_sha1": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        },
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/CC0-1.0.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/CC0-1.0.txt",
+          "git_blob_sha1": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/CC0-1.0.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/CC0-1.0.txt",
+          "git_blob_sha1": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        },
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/CC0-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/CC0-1.0.txt",
+          "git_blob_sha1": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/CC0-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/CC0-1.0.txt",
+          "git_blob_sha1": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/CC0-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/CC0-1.0.txt",
+          "git_blob_sha1": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        },
+        {
+          "project": "KDE/breeze",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/CC0-1.0.txt",
+          "url": "https://raw.githubusercontent.com/KDE/breeze/v6.3.6/LICENSES/CC0-1.0.txt",
+          "git_blob_sha1": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/FTL.txt",
+      "bytes": 6743,
+      "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/FTL.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/FTL.txt",
+          "git_blob_sha1": "c406d150fa57aaf7a5b950b6cf302daeba1d0bb9"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/GFDL-1.2-or-later.txt",
+      "bytes": 20272,
+      "sha256": "1118a91a3290bc8981f922dfcffc1a619592c007aa31b7a98cee694d933c86ce",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GFDL-1.2-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/GFDL-1.2-or-later.txt",
+          "git_blob_sha1": "83c375aba10545b8ad289a7349f0e0b8838c5a71"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/GFDL-1.3-no-invariants-only.txt",
+      "bytes": 22955,
+      "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "git_blob_sha1": "857214dd84593e0bacaac0211d76de0b69f2fa18"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "git_blob_sha1": "857214dd84593e0bacaac0211d76de0b69f2fa18"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "git_blob_sha1": "857214dd84593e0bacaac0211d76de0b69f2fa18"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/GPL-2.0-only.txt",
+      "bytes": 17623,
+      "sha256": "d1cf0896da7045d841fe45b0991cf35540bac1a17b5d11f4afcf8fcb950246b5",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/GPL-2.0-only.txt",
+          "git_blob_sha1": "0f3d6411da3778f81cfa00becd9b187da2e98722"
+        },
+        {
+          "project": "KDE/breeze",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/breeze/v6.3.6/LICENSES/GPL-2.0-only.txt",
+          "git_blob_sha1": "0f3d6411da3778f81cfa00becd9b187da2e98722"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/GPL-2.0-or-later.txt",
+      "bytes": 17622,
+      "sha256": "606aa26338f69ce178f1cbc648b7574aec4b5bbaeb20f4df36ff49010cb8fbbd",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-2.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/GPL-2.0-or-later.txt",
+          "git_blob_sha1": "1d80ac3653ff6a7a40802991715f49e373d7944e"
+        },
+        {
+          "project": "KDE/breeze",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-2.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/breeze/v6.3.6/LICENSES/GPL-2.0-or-later.txt",
+          "git_blob_sha1": "1d80ac3653ff6a7a40802991715f49e373d7944e"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/GPL-3.0-only.txt",
+      "bytes": 34470,
+      "sha256": "2ca9503d76d1ffab14f599b4741382eec11face60ad1f0d7a41897809003a286",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/GPL-3.0-only.txt",
+          "git_blob_sha1": "e142a525bd3fcc4eb1964d6b6b9a0434eee11d89"
+        },
+        {
+          "project": "KDE/breeze",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/breeze/v6.3.6/LICENSES/GPL-3.0-only.txt",
+          "git_blob_sha1": "e142a525bd3fcc4eb1964d6b6b9a0434eee11d89"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/GPL-3.0-or-later.txt",
+      "bytes": 34470,
+      "sha256": "2ca9503d76d1ffab14f599b4741382eec11face60ad1f0d7a41897809003a286",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-3.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/GPL-3.0-or-later.txt",
+          "git_blob_sha1": "e142a525bd3fcc4eb1964d6b6b9a0434eee11d89"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/HPND.txt",
+      "bytes": 1188,
+      "sha256": "67ac968431270291f5e9cd3ed76705e1169f57082ee102093b2543b28cef63cf",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/HPND.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/HPND.txt",
+          "git_blob_sha1": "e54a695e16e145af42c1d514edc2652596427115"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/IJG.txt",
+      "bytes": 1815,
+      "sha256": "1cb448f5e2e6d3aca60943f4eee1a04675628dc0266a074a42bc1560ebc28d61",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/IJG.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/IJG.txt",
+          "git_blob_sha1": "eec5341d1c4e9ded532479684d061ffe3f6915b2"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/IPL-1.0.txt",
+      "bytes": 11789,
+      "sha256": "d5328e672fb1bff47ee18e890784541453380081cf3771bb7b3c06fc19c7d503",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/IPL-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/IPL-1.0.txt",
+          "git_blob_sha1": "b779b1402a4a7c33310aa3c908f53bff5c004be4"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Imlib2.txt",
+      "bytes": 1986,
+      "sha256": "8846f2baba1a7f4c36f7ca19a923a000d8a21afa37cf0fe006f6ce88a6058a89",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Imlib2.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Imlib2.txt",
+          "git_blob_sha1": "b8430d80a3fcf6f8facb955e2fb0b1b769615794"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LGPL-2.0-only.txt",
+      "bytes": 24774,
+      "sha256": "de588a8b1c41fe73ffe1201f9d12c718a988ed8e1302929625a6e7c2bced7461",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/LGPL-2.0-only.txt",
+          "git_blob_sha1": "5c96471aafad2c2760eba0cc8776c2c0cf318c2c"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LGPL-2.0-or-later.txt",
+      "bytes": 24774,
+      "sha256": "de588a8b1c41fe73ffe1201f9d12c718a988ed8e1302929625a6e7c2bced7461",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/LGPL-2.0-or-later.txt",
+          "git_blob_sha1": "5c96471aafad2c2760eba0cc8776c2c0cf318c2c"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LGPL-2.1-only.txt",
+      "bytes": 25911,
+      "sha256": "211f1b738d1b864bab2648bee9b55becd39fd2d6aa49c1196e7d87b41db4bc07",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.1-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/LGPL-2.1-only.txt",
+          "git_blob_sha1": "130dffb311585f3f65054857009624e8ccd7a7d4"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LGPL-2.1-or-later.txt",
+      "bytes": 25967,
+      "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.1-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/LGPL-2.1-or-later.txt",
+          "git_blob_sha1": "c9aa53018e7609d2481f8c617a23276cbdfd81ee"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LGPL-3.0-only.txt",
+      "bytes": 7431,
+      "sha256": "476b03829862ab7e3ed920f87fad3de3c995f7dd93c26476eb40f0117de43fdc",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/LGPL-3.0-only.txt",
+          "git_blob_sha1": "bd405afbefe8ca71580437a5deedb48f1084f420"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LGPL-3.0-or-later.txt",
+      "bytes": 7427,
+      "sha256": "ed4d84ce3547932c66f7d5e383378ee7cc1a37d429bbae9cca39dc942fd3b4a6",
+      "sources": [
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-3.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/LGPL-3.0-or-later.txt",
+          "git_blob_sha1": "c9287dd363f6297420bfc4e43a6e9d4f7cee5807"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Libpng.txt",
+      "bytes": 4120,
+      "sha256": "58fe669792f9b4e0740bf75ecfe90b5326128bb2ce7e27e1c342abd9db4d8ea6",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Libpng.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Libpng.txt",
+          "git_blob_sha1": "81c1c4dd534fdd23ea97bdcfc7dcdc9cd46f3576"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt",
+      "bytes": 1852,
+      "sha256": "0526625fcc746a42d3f19a0ab357d3dc8479fdbe3bfd168825498f50215c7a63",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt",
+          "git_blob_sha1": "9f4ae05fa5c02955713964a0f88a6bb67ad03be5"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LicenseRef-ICC-License.txt",
+      "bytes": 463,
+      "sha256": "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LicenseRef-ICC-License.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/LicenseRef-ICC-License.txt",
+          "git_blob_sha1": "e25b1d39f1ee489362fe15dae6b01b9522735dc7"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LicenseRef-KDE-Accepted-GPL.txt",
+      "bytes": 662,
+      "sha256": "ef839531eb65b0168f9aed14047c84be13e9ea38801a73bc18abe24dc93e6ac9",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LicenseRef-KDE-Accepted-GPL.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/LicenseRef-KDE-Accepted-GPL.txt",
+          "git_blob_sha1": "60a2dffc9cee5ae6067c259b0f741aeee76e09a6"
+        },
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LicenseRef-KDE-Accepted-GPL.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/LicenseRef-KDE-Accepted-GPL.txt",
+          "git_blob_sha1": "60a2dffc9cee5ae6067c259b0f741aeee76e09a6"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LicenseRef-KDE-Accepted-GPL.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/LicenseRef-KDE-Accepted-GPL.txt",
+          "git_blob_sha1": "60a2dffc9cee5ae6067c259b0f741aeee76e09a6"
+        },
+        {
+          "project": "KDE/breeze",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LicenseRef-KDE-Accepted-GPL.txt",
+          "url": "https://raw.githubusercontent.com/KDE/breeze/v6.3.6/LICENSES/LicenseRef-KDE-Accepted-GPL.txt",
+          "git_blob_sha1": "60a2dffc9cee5ae6067c259b0f741aeee76e09a6"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LicenseRef-KDE-Accepted-LGPL.txt",
+      "bytes": 665,
+      "sha256": "d9f25707d20e804f15005be46527366b0604bd739754d144a83d3983d94a9a6a",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LicenseRef-KDE-Accepted-LGPL.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/LicenseRef-KDE-Accepted-LGPL.txt",
+          "git_blob_sha1": "232b3c5da11817f7928d1d066786a761a99a7992"
+        },
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LicenseRef-KDE-Accepted-LGPL.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/LicenseRef-KDE-Accepted-LGPL.txt",
+          "git_blob_sha1": "232b3c5da11817f7928d1d066786a761a99a7992"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LicenseRef-KDE-Accepted-LGPL.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/LicenseRef-KDE-Accepted-LGPL.txt",
+          "git_blob_sha1": "232b3c5da11817f7928d1d066786a761a99a7992"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LicenseRef-Lcs-Telegraphics.txt",
+      "bytes": 139,
+      "sha256": "c10225ebbd5191bfdd761b0d7752c785f2453ab665d6c454473fb12d254668aa",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LicenseRef-Lcs-Telegraphics.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/LicenseRef-Lcs-Telegraphics.txt",
+          "git_blob_sha1": "6c03ad2aff71b8e39a282376bbd20179f5befbc5"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LicenseRef-Qt-Commercial.txt",
+      "bytes": 462,
+      "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LicenseRef-Qt-Commercial.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "git_blob_sha1": "825b1f358b1f42d762112defbf0a193c9d968488"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LicenseRef-Qt-Commercial.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "git_blob_sha1": "825b1f358b1f42d762112defbf0a193c9d968488"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LicenseRef-Qt-Commercial.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "git_blob_sha1": "825b1f358b1f42d762112defbf0a193c9d968488"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LicenseRef-SHA1-Public-Domain.txt",
+      "bytes": 144,
+      "sha256": "65d86b8ec6b1cd8b8f6e64fd8710274ba00d6a3c520e00dfdcd1c3d2071f3305",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LicenseRef-SHA1-Public-Domain.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/LicenseRef-SHA1-Public-Domain.txt",
+          "git_blob_sha1": "2ebbf9a78ad592c705e5b6e22e20cfb8f1d11abf"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/LicenseRef-synaptics.txt",
+      "bytes": 1048,
+      "sha256": "17b9d361cd9c583481d37f476b68f5133b4e004de4ac6e8466d3736a0798ca8f",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LicenseRef-synaptics.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/LicenseRef-synaptics.txt",
+          "git_blob_sha1": "8cdef552631601f4f799aa42f9029cc77dd54363"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Linux-syscall-note.txt",
+      "bytes": 624,
+      "sha256": "3f9e477523febab58de8b716ccfbcf02e6ef1c8e7728953905e8558637abe2a9",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Linux-syscall-note.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Linux-syscall-note.txt",
+          "git_blob_sha1": "82054e66953e0ebf83c4a61bfc1deaaddf755c80"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/MIT-Khronos-old.txt",
+      "bytes": 1306,
+      "sha256": "3c58021633974f9ed3c3d445a374240a5244fd039628f4d7f6f3e674bc8e6694",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/MIT-Khronos-old.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/MIT-Khronos-old.txt",
+          "git_blob_sha1": "06d18a567301e6e35d4a7c5fa7b443cb1ac66ea9"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/MIT-open-group.txt",
+      "bytes": 897,
+      "sha256": "c55d2ab72d8a4f9e9cd8fbd1379268e575e8cfa16874affa5899b75a6d754514",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/MIT-open-group.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/MIT-open-group.txt",
+          "git_blob_sha1": "8b6789ae03ca8e0791f422c4ba656faf2b1f0221"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/MIT.txt",
+      "bytes": 1108,
+      "sha256": "8f25018489d6fe0dec34a352314c38dc146247b7de65735790f4398a92afa84b",
+      "sources": [
+        {
+          "project": "KDE/kwin",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/MIT.txt",
+          "url": "https://raw.githubusercontent.com/KDE/kwin/v6.3.6/LICENSES/MIT.txt",
+          "git_blob_sha1": "204b93da48d02900098ced21c54062ffbff36b9c"
+        },
+        {
+          "project": "KDE/breeze",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/MIT.txt",
+          "url": "https://raw.githubusercontent.com/KDE/breeze/v6.3.6/LICENSES/MIT.txt",
+          "git_blob_sha1": "204b93da48d02900098ced21c54062ffbff36b9c"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/MPL-2.0.txt",
+      "bytes": 16726,
+      "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/MPL-2.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/MPL-2.0.txt",
+          "git_blob_sha1": "d0a1fa1482eea82e19510e7920cbe3a03e41f691"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/OFL-1.1.txt",
+      "bytes": 4599,
+      "sha256": "1d361a8f8e8ce6e68457dcd93fb56e162e6baa3bbb7e7573a290d44399f6b57e",
+      "sources": [
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/OFL-1.1.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/OFL-1.1.txt",
+          "git_blob_sha1": "40bd8a65d5330c74be756ce4c024d1363b77675c"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Qt-GPL-exception-1.0.txt",
+      "bytes": 965,
+      "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Qt-GPL-exception-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+          "git_blob_sha1": "d0322bf0e4e1d484d35cc6a1d96fa2b65b9d579b"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Qt-GPL-exception-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+          "git_blob_sha1": "d0322bf0e4e1d484d35cc6a1d96fa2b65b9d579b"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Qt-GPL-exception-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/Qt-GPL-exception-1.0.txt",
+          "git_blob_sha1": "d0322bf0e4e1d484d35cc6a1d96fa2b65b9d579b"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/SPL-1.0.txt",
+      "bytes": 23547,
+      "sha256": "f58f2f30909982445f97f1a61667261920a7caeab21ef5bea1b740f5b144d141",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/SPL-1.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/SPL-1.0.txt",
+          "git_blob_sha1": "55c5da3447a1e689bafe435dda2768f968f41f2e"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Unicode-3.0.txt",
+      "bytes": 1995,
+      "sha256": "80bb6294022d8764adb36a9d65ebb6bd94efb1865918a71e31e6c247607d7634",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Unicode-3.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Unicode-3.0.txt",
+          "git_blob_sha1": "739715c45cf49d00f3b3832cb353f8ffd385eb22"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Unicode-DFS-2016.txt",
+      "bytes": 2858,
+      "sha256": "a307313c2500d85dec8b3dd7e86b17e5dc08b6bda00daebe4d68f7d36beda42d",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/Unicode-DFS-2016.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/Unicode-DFS-2016.txt",
+          "git_blob_sha1": "f4d58d39fd301331bdd54f40cf8de1b0f0b841d9"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Unlicense.txt",
+      "bytes": 1148,
+      "sha256": "ffc5ee3c1dca43a6aa11ec05d67358dadc66bcf47e0196823ea754c8dfdb1229",
+      "sources": [
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Unlicense.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/Unlicense.txt",
+          "git_blob_sha1": "44f6ecc6a219f9f5539a5eef424bd923db15c582"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/X11.txt",
+      "bytes": 1338,
+      "sha256": "e2936c6509784b4f0ec27bac74182393866fad9422b29a70e085ff14aba87193",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/X11.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/X11.txt",
+          "git_blob_sha1": "e1cd1e01e60d42aa148a95f0fe318cc1a17480f6"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Xerox.txt",
+      "bytes": 965,
+      "sha256": "b6bc52205d01e10cf43dbb7b8aec06dcaa3b21d1486e7c9c0bec329ee8244d8d",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Xerox.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Xerox.txt",
+          "git_blob_sha1": "481d3b1493661f7f04e6792c6099c2bada95279b"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/Zlib.txt",
+      "bytes": 1465,
+      "sha256": "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/Zlib.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/Zlib.txt",
+          "git_blob_sha1": "9c57e18006ec54be5d52d0bd4ff04cd5432c975f"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/blessing.txt",
+      "bytes": 244,
+      "sha256": "592db1199aab67aafe4515db9808b420db122083807c5329b2f061951e79acbe",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/blessing.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/blessing.txt",
+          "git_blob_sha1": "7a1b711a6b86f81b9b3943340f9f47c5a612f2f0"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/libpng-2.0.txt",
+      "bytes": 5345,
+      "sha256": "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/libpng-2.0.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/libpng-2.0.txt",
+          "git_blob_sha1": "25f298f0fcfd8757bbd9a6386d8fcb2d644cfce9"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-desktop-6.3.6-GPL-2.0-only.txt",
+      "bytes": 17277,
+      "sha256": "b58671fb4d9e9efeb9a6af1bdba02e61ac69af654855b45a372efe8f52413f83",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/GPL-2.0-only.txt",
+          "git_blob_sha1": "3b6070fcd0c53e0e40d54f61cbe4e0e95b23a431"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/GPL-2.0-only.txt",
+          "git_blob_sha1": "3b6070fcd0c53e0e40d54f61cbe4e0e95b23a431"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-desktop-6.3.6-GPL-2.0-or-later.txt",
+      "bytes": 17277,
+      "sha256": "b58671fb4d9e9efeb9a6af1bdba02e61ac69af654855b45a372efe8f52413f83",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-2.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/GPL-2.0-or-later.txt",
+          "git_blob_sha1": "3b6070fcd0c53e0e40d54f61cbe4e0e95b23a431"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-2.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/GPL-2.0-or-later.txt",
+          "git_blob_sha1": "3b6070fcd0c53e0e40d54f61cbe4e0e95b23a431"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-desktop-6.3.6-GPL-3.0-only.txt",
+      "bytes": 34575,
+      "sha256": "c7120bba88c79b87ca40eacc1cf4ac95bcb2e96b8a00dd91886ef81dbad87f33",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/GPL-3.0-only.txt",
+          "git_blob_sha1": "599077110a3ad4fd0b729dd03d3ec5b787130f6a"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/GPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/GPL-3.0-only.txt",
+          "git_blob_sha1": "599077110a3ad4fd0b729dd03d3ec5b787130f6a"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-desktop-6.3.6-LGPL-2.0-only.txt",
+      "bytes": 24782,
+      "sha256": "e2eb0591a1bd9f9d49bb8c0dbbdae232b6ee9e1b2f5584617b0f2d6072464afe",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/LGPL-2.0-only.txt",
+          "git_blob_sha1": "ec9eedc542140aa47722bd613f727cede093772d"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/LGPL-2.0-only.txt",
+          "git_blob_sha1": "ec9eedc542140aa47722bd613f727cede093772d"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-desktop-6.3.6-LGPL-2.0-or-later.txt",
+      "bytes": 24782,
+      "sha256": "e2eb0591a1bd9f9d49bb8c0dbbdae232b6ee9e1b2f5584617b0f2d6072464afe",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/LGPL-2.0-or-later.txt",
+          "git_blob_sha1": "ec9eedc542140aa47722bd613f727cede093772d"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/LGPL-2.0-or-later.txt",
+          "git_blob_sha1": "ec9eedc542140aa47722bd613f727cede093772d"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-desktop-6.3.6-LGPL-2.1-only.txt",
+      "bytes": 25902,
+      "sha256": "6aee5c3d7c55f3d8ff45b1245b8427efaf0a59e9c52d7139c79bff7056e9a611",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.1-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/LGPL-2.1-only.txt",
+          "git_blob_sha1": "aaaba1688e048f86f1003dfdc55f281b135d7025"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.1-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/LGPL-2.1-only.txt",
+          "git_blob_sha1": "aaaba1688e048f86f1003dfdc55f281b135d7025"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-desktop-6.3.6-LGPL-2.1-or-later.txt",
+      "bytes": 25902,
+      "sha256": "6aee5c3d7c55f3d8ff45b1245b8427efaf0a59e9c52d7139c79bff7056e9a611",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.1-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/LGPL-2.1-or-later.txt",
+          "git_blob_sha1": "aaaba1688e048f86f1003dfdc55f281b135d7025"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-2.1-or-later.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/LGPL-2.1-or-later.txt",
+          "git_blob_sha1": "aaaba1688e048f86f1003dfdc55f281b135d7025"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-desktop-6.3.6-LGPL-3.0-only.txt",
+      "bytes": 7356,
+      "sha256": "18a78fc7bd236653ab5e2ff3393e3d5f20468ccc5500dc2d7b057c3f313a7b2b",
+      "sources": [
+        {
+          "project": "KDE/plasma-desktop",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-desktop/v6.3.6/LICENSES/LGPL-3.0-only.txt",
+          "git_blob_sha1": "9e2e9f7831fb391818affa017074c019cabec355"
+        },
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/LGPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/LGPL-3.0-only.txt",
+          "git_blob_sha1": "9e2e9f7831fb391818affa017074c019cabec355"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/plasma-workspace-6.3.6-MIT.txt",
+      "bytes": 1078,
+      "sha256": "0c22d71ab6599696c5dabbdc3cc11ad68016d00a01efa2980538e42c9ccf73f3",
+      "sources": [
+        {
+          "project": "KDE/plasma-workspace",
+          "release_tag": "v6.3.6",
+          "upstream_path": "LICENSES/MIT.txt",
+          "url": "https://raw.githubusercontent.com/KDE/plasma-workspace/v6.3.6/LICENSES/MIT.txt",
+          "git_blob_sha1": "f0fd20ab686a820762785ae45a295795f0be1f3f"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/qtbase-6.8.3-BSD-2-Clause.txt",
+      "bytes": 1276,
+      "sha256": "8fda146749ca071ac9cdce2e24d25444676ea48d1f9dccc2b7c15c054b717db8",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/BSD-2-Clause.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/BSD-2-Clause.txt",
+          "git_blob_sha1": "7e7fb71e0fce53ef1661277c5b4503c6e049a615"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/BSD-2-Clause.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/BSD-2-Clause.txt",
+          "git_blob_sha1": "7e7fb71e0fce53ef1661277c5b4503c6e049a615"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/qtbase-6.8.3-BSD-3-Clause.txt",
+      "bytes": 1469,
+      "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/BSD-3-Clause.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/BSD-3-Clause.txt",
+          "git_blob_sha1": "b91bbd89468099ae5c3028f176783976ca538187"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/BSD-3-Clause.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/BSD-3-Clause.txt",
+          "git_blob_sha1": "b91bbd89468099ae5c3028f176783976ca538187"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/BSD-3-Clause.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/BSD-3-Clause.txt",
+          "git_blob_sha1": "b91bbd89468099ae5c3028f176783976ca538187"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/qtbase-6.8.3-GPL-2.0-only.txt",
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/GPL-2.0-only.txt",
+          "git_blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/GPL-2.0-only.txt",
+          "git_blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GPL-2.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/GPL-2.0-only.txt",
+          "git_blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/qtbase-6.8.3-GPL-2.0-or-later.txt",
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GPL-2.0-or-later.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/GPL-2.0-or-later.txt",
+          "git_blob_sha1": "d159169d1050894d3ea3b98e1c965c4058208fe1"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/qtbase-6.8.3-GPL-3.0-only.txt",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/GPL-3.0-only.txt",
+          "git_blob_sha1": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/GPL-3.0-only.txt",
+          "git_blob_sha1": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/GPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/GPL-3.0-only.txt",
+          "git_blob_sha1": "94a9ed024d3859793618152ea559a168bbcbb5e2"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/qtbase-6.8.3-LGPL-3.0-only.txt",
+      "bytes": 7651,
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LGPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/LGPL-3.0-only.txt",
+          "git_blob_sha1": "65c5ca88a67c30becee01c5a8816d964b03862f9"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LGPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/LGPL-3.0-only.txt",
+          "git_blob_sha1": "65c5ca88a67c30becee01c5a8816d964b03862f9"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/LGPL-3.0-only.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/LGPL-3.0-only.txt",
+          "git_blob_sha1": "65c5ca88a67c30becee01c5a8816d964b03862f9"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/qtbase-6.8.3-MIT.txt",
+      "bytes": 1111,
+      "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc",
+      "sources": [
+        {
+          "project": "qt/qtbase",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/MIT.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtbase/v6.8.3/LICENSES/MIT.txt",
+          "git_blob_sha1": "bc65af3cbd380a2b5e6b3f37d359d3c51ff0fa71"
+        },
+        {
+          "project": "qt/qtdeclarative",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/MIT.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtdeclarative/v6.8.3/LICENSES/MIT.txt",
+          "git_blob_sha1": "bc65af3cbd380a2b5e6b3f37d359d3c51ff0fa71"
+        },
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/MIT.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/MIT.txt",
+          "git_blob_sha1": "bc65af3cbd380a2b5e6b3f37d359d3c51ff0fa71"
+        }
+      ]
+    },
+    {
+      "path": "ThirdParty/desktop/licenses/qtwayland-6.8.3-HPND.txt",
+      "bytes": 1188,
+      "sha256": "5716e5cd198ed5c4ca2c39de067e89d9f4ac7537c88bfaff661820ef1fe0722d",
+      "sources": [
+        {
+          "project": "qt/qtwayland",
+          "release_tag": "v6.8.3",
+          "upstream_path": "LICENSES/HPND.txt",
+          "url": "https://raw.githubusercontent.com/qt/qtwayland/v6.8.3/LICENSES/HPND.txt",
+          "git_blob_sha1": "f2f65ac29d25cfe9fa0e5595880f013a286e5a96"
+        }
+      ]
+    }
+  ],
+  "upstream_references": [
+    "https://doc.qt.io/qt-6.8/licensing.html",
+    "https://code.qt.io/cgit/qt/qtbase.git/tree/LICENSES?h=v6.8.3",
+    "https://code.qt.io/cgit/qt/qtwayland.git/tree/LICENSES?h=v6.8.3",
+    "https://invent.kde.org/plasma/kwin/-/tree/v6.3.6/LICENSES"
+  ]
+}

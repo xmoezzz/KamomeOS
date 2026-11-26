@@ -1,0 +1,13 @@
+/build/
+/dist/
+/toolchains/
+/ThirdParty/desktop/distfiles/**/*.apk
+/SHA256SUMS
+
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.tmp
+*.partial
+*.part

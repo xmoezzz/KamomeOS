@@ -1,0 +1,4 @@
+#!/bin/sh
+export PATH=/bin:/sbin:/usr/bin:/usr/sbin
+export HOME=/root
+printf 'Userland startup complete. Use initctl status; initctl poweroff to shut down.\n'

@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "purpose": "Pinned native shared-mime-info 2.4 generator and its actual ELF dependency closure",
+  "branch": "v3.22",
+  "architecture": "x86_64",
+  "index": {
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/APKINDEX.tar.gz",
+    "sha256": "2c1a6b0189de05eafa5f11cb4ca951c21cb29fbedc88bd174dc28290054e8d4a",
+    "architecture": "x86_64",
+    "repository": "main"
+  },
+  "packages": [
+    {
+      "name": "glib",
+      "version": "2.84.4-r0",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/glib-2.84.4-r0.apk",
+      "license": "LGPL-2.1-or-later",
+      "upstream": "https://developer.gnome.org/glib/",
+      "source_package": "glib",
+      "source_build_commit": "9a0d606dfb2af556b9b96a9e8bb511b2bd0ddbed",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/9a0d606dfb2af556b9b96a9e8bb511b2bd0ddbed/main/glib/APKBUILD",
+      "apk_index_checksum": "Q1/K0Jl7TLEP+X4tiLCzcSD6CAcMc=",
+      "sha256": "f9ec9e7d1f348fe2a87a124261f560909d1a4ac3020964c4ec372ff50f8ffad5",
+      "bytes": 2037988,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "libgcc",
+      "version": "14.2.0-r6",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/libgcc-14.2.0-r6.apk",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "upstream": "https://gcc.gnu.org",
+      "source_package": "gcc",
+      "source_build_commit": "fbf60319be3bbaf6dd32ef55cc6fb7189e05c266",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/fbf60319be3bbaf6dd32ef55cc6fb7189e05c266/main/gcc/APKBUILD",
+      "apk_index_checksum": "Q1aUWRHcKxNIXpdGDZ3ycWrRoKoy0=",
+      "sha256": "04f3467bc967e705221a843fe4d3de5850db826e571686e0c0ed453d38cb5c59",
+      "bytes": 81560,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "libintl",
+      "version": "0.24.1-r0",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/libintl-0.24.1-r0.apk",
+      "license": "LGPL-2.1-or-later",
+      "upstream": "https://www.gnu.org/software/gettext/gettext.html",
+      "source_package": "gettext",
+      "source_build_commit": "215a26431d1b09c56cb2a9ffe10175feb9518fd8",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/215a26431d1b09c56cb2a9ffe10175feb9518fd8/main/gettext/APKBUILD",
+      "apk_index_checksum": "Q1j0QnXDFJGU/6G3uuKUaSifdY7T0=",
+      "sha256": "1e9900a63a851e790b28d201d5c11872a5ff74322fd998c06ac952c6a2ed1ce4",
+      "bytes": 39829,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "libstdc++",
+      "version": "14.2.0-r6",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/libstdc++-14.2.0-r6.apk",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "upstream": "https://gcc.gnu.org",
+      "source_package": "gcc",
+      "source_build_commit": "fbf60319be3bbaf6dd32ef55cc6fb7189e05c266",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/fbf60319be3bbaf6dd32ef55cc6fb7189e05c266/main/gcc/APKBUILD",
+      "apk_index_checksum": "Q17fXKwemP/k+zYJ9I3tg7Nb7BTJ0=",
+      "sha256": "939f7c99898f3e8154207a17f4acbe8bc40437e1bb1b43f5525620ca9e452a2e",
+      "bytes": 942558,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "libxml2",
+      "version": "2.13.9-r1",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/libxml2-2.13.9-r1.apk",
+      "license": "MIT",
+      "upstream": "https://gitlab.gnome.org/GNOME/libxml2",
+      "source_package": "libxml2",
+      "source_build_commit": "0f705887341201fb4fffd22984d951f63eedce79",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/0f705887341201fb4fffd22984d951f63eedce79/main/libxml2/APKBUILD",
+      "apk_index_checksum": "Q1pHA9t30YB6aTiNIJOrAITWr1umg=",
+      "sha256": "be361698c6f728f492b99550e99e898ae478940fe593d8c11b14c5f3d1b5a938",
+      "bytes": 496663,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "musl",
+      "version": "1.2.5-r13",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/musl-1.2.5-r13.apk",
+      "license": "MIT",
+      "upstream": "https://musl.libc.org/",
+      "source_package": "musl",
+      "source_build_commit": "ddaf59b84bc6983a37d6e24d2210c2c4791642bb",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/ddaf59b84bc6983a37d6e24d2210c2c4791642bb/main/musl/APKBUILD",
+      "apk_index_checksum": "Q1Kd1D3m57UuRVKkGgKHd5yKqNj0s=",
+      "sha256": "359890bc7c4dc5fee7a85192de60a471c987e4664767288578beca60a44db2c8",
+      "bytes": 412387,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "pcre2",
+      "version": "10.46-r1",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/pcre2-10.46-r1.apk",
+      "license": "BSD-3-Clause",
+      "upstream": "https://pcre.org/",
+      "source_package": "pcre2",
+      "source_build_commit": "f5ca111ded52f3c1f4298b09e118af54fba80aa1",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/f5ca111ded52f3c1f4298b09e118af54fba80aa1/main/pcre2/APKBUILD",
+      "apk_index_checksum": "Q13dtTGs4+j+OsqlUpuIx/Stdxq80=",
+      "sha256": "e0e0e3c5f3b4a37a77799a7367bb40dd38596be55f56f3bc60f2cb4b584f842c",
+      "bytes": 314617,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "shared-mime-info",
+      "version": "2.4-r6",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/shared-mime-info-2.4-r6.apk",
+      "license": "GPL-2.0-or-later",
+      "upstream": "https://www.freedesktop.org/Software/shared-mime-info",
+      "source_package": "shared-mime-info",
+      "source_build_commit": "928e1a4d6ab69057a9b8db5dd8b3077e06a0c0ec",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/928e1a4d6ab69057a9b8db5dd8b3077e06a0c0ec/main/shared-mime-info/APKBUILD",
+      "apk_index_checksum": "Q110818bGi+gPOQzRGgObjfOM8Gag=",
+      "sha256": "f399f0cf1923b5bb863c5cce0b5c43f9ba019bdb74085087aa10a906034b95b3",
+      "bytes": 371067,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "xz-libs",
+      "version": "5.8.4-r0",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/xz-libs-5.8.4-r0.apk",
+      "license": "GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later",
+      "upstream": "https://tukaani.org/xz/",
+      "source_package": "xz",
+      "source_build_commit": "4ad8da6dc8e2b7ed46653b9844835babc3a166ae",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/4ad8da6dc8e2b7ed46653b9844835babc3a166ae/main/xz/APKBUILD",
+      "apk_index_checksum": "Q1X0YmFl0cO3oZ7tOFPfzKPT6m0kU=",
+      "sha256": "37e169b7b400304fa7027cab79f9c1c7a280e83acf6c95463384b8abb7ebb254",
+      "bytes": 118297,
+      "payload_architecture": "x86_64"
+    },
+    {
+      "name": "zlib",
+      "version": "1.4-r0",
+      "architecture": "x86_64",
+      "repository": "main",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.22/main/x86_64/zlib-1.4-r0.apk",
+      "license": "Zlib",
+      "upstream": "https://zlib.net/",
+      "source_package": "zlib",
+      "source_build_commit": "a01d2885b6dc5443913a4a40f3689984ab66e7bb",
+      "source_recipe": "https://gitlab.alpinelinux.org/alpine/aports/-/blob/a01d2885b6dc5443913a4a40f3689984ab66e7bb/main/zlib/APKBUILD",
+      "apk_index_checksum": "Q1EHjMEsJcFTsyYtFfIcswNU8ZoRA=",
+      "sha256": "a271d6491037f7037010ac98b40f7d2b81c733f425b20294ee771b6ed7571038",
+      "bytes": 56274,
+      "payload_architecture": "x86_64"
+    }
+  ],
+  "executed_files": {
+    "lib/ld-musl-x86_64.so.1": {
+      "bytes": 662120,
+      "sha256": "6600020aec4ea506e4310a4f48ce8a998e85885d90863bade0e7344dcb067552"
+    },
+    "usr/bin/update-mime-database": {
+      "bytes": 63784,
+      "sha256": "2855c27aeaafe81104b90c4c9b9b47ea2035842abca599c8637676bfe3b63593"
+    },
+    "usr/lib/libgcc_s.so.1": {
+      "bytes": 173920,
+      "sha256": "0cd532bd6739a5419c5a14e8897ad4e9de0df77c9f4e8e6ba202e369a8c8b4e5"
+    },
+    "usr/lib/libglib-2.0.so.0.8400.4": {
+      "bytes": 1416216,
+      "sha256": "67715b710979808a04074074839e34073346e94ced8fe3db9cb03366a5df1ba8"
+    },
+    "usr/lib/libintl.so.8.4.3": {
+      "bytes": 136912,
+      "sha256": "4a76853f25c3c236211af6326d35273b32aa27a52704a10e8c23f96361d04316"
+    },
+    "usr/lib/liblzma.so.5.8.4": {
+      "bytes": 231288,
+      "sha256": "dfd55763f5db4c7d972c0f0236f513b80b257d441594c4aa2c39c8a11052622a"
+    },
+    "usr/lib/libpcre2-8.so.0.14.0": {
+      "bytes": 772064,
+      "sha256": "be4f383fb0e63c815268d5684b46e1807d5b96cfb6767337bacb35cf21924b30"
+    },
+    "usr/lib/libstdc++.so.6.0.33": {
+      "bytes": 2771336,
+      "sha256": "5d72f927924ae6b0b27febbab7598e0684b3cce9b377ef93315be96e11812f3a"
+    },
+    "usr/lib/libxml2.so.2.13.9": {
+      "bytes": 1076192,
+      "sha256": "ea7b22441db09f2374139b796a1c4f29e6f88ef1d9bb6f3d693f021162ae35c4"
+    },
+    "usr/lib/libz.so.1.4": {
+      "bytes": 108376,
+      "sha256": "fe2c7a1a9dda3d9286ec0971c8f5bdbdfd0fd6f5dcafd0c5bebbd27514e96b39"
+    }
+  },
+  "input_xml": {
+    "path": "build/desktop/sysroot/usr/share/mime/packages/freedesktop.org.xml",
+    "bytes": 2488673,
+    "sha256": "dacfd65f815c094da7a23ebb8b00d26501e32c7c885dfe0cb2dd685c94ae9f57"
+  },
+  "source_archive": {
+    "url": "https://gitlab.freedesktop.org/xdg/shared-mime-info/-/archive/2.4/shared-mime-info-2.4.tar.gz",
+    "sha512": "17b443c2c09a432d09e4c83db956f8c0c3a768cfa9ffb8c87cd2d7c9002b95d010094e2bc64dd35946205a0f8b2d87c4f8f0a1faec86443e2edd502aa8f7cc8f"
+  },
+  "verification": "Original official HTTPS APKINDEX identity, compressed control checksum, datahash, complete SHA256/size; runtime generator and every loaded ELF hashed before execution; no installation scripts",
+  "note": "Build-host binary dependencies are reproducible pinned downloads, not guest files or bundled corresponding sources."
+}

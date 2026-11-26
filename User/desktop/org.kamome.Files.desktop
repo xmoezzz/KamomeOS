@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kamome Files
+Comment=Browse local files and folders
+Exec=/usr/bin/kamome-tools files %f
+Icon=system-file-manager
+Categories=System;FileManager;
+Terminal=false

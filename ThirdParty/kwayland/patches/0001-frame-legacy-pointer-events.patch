@@ -1,0 +1,83 @@
+From: Kamome compatibility integration
+Subject: Preserve pointer event boundaries with pre-v5 Wayland servers
+
+KWin's nested backend forwards the frame signal to its inner clients.  A
+wl_pointer before version 5 has no protocol frame, so expose one internal
+frame after each legacy event.  Keep native version-5-and-newer batching.
+Capture the version before delivery and guard Pointer against destruction by
+a directly connected event slot; do not dereference Private after delivery.
+
+--- a/src/client/pointer.cpp
++++ b/src/client/pointer.cpp
+@@ -101,7 +101,15 @@
+ {
+     auto p = reinterpret_cast<Pointer::Private *>(data);
+     Q_ASSERT(p->pointer == pointer);
++    // Before wl_pointer v5, each event is complete without a protocol frame.
++    // Preserve that boundary for consumers which forward to newer clients.
++    // A direct event slot may destroy Pointer, so do not access p afterward.
++    const bool legacy = wl_proxy_get_version(reinterpret_cast<wl_proxy *>(pointer)) < WL_POINTER_FRAME_SINCE_VERSION;
++    const QPointer<Pointer> owner(p->q);
+     p->enter(serial, surface, QPointF(wl_fixed_to_double(sx), wl_fixed_to_double(sy)));
++    if (legacy && owner) {
++        Q_EMIT owner->frame();
++    }
+ }
+ 
+ void Pointer::Private::enter(uint32_t serial, wl_surface *surface, const QPointF &relativeToSurface)
+@@ -116,7 +124,12 @@
+     auto p = reinterpret_cast<Pointer::Private *>(data);
+     Q_ASSERT(p->pointer == pointer);
+     Q_UNUSED(surface)
++    const bool legacy = wl_proxy_get_version(reinterpret_cast<wl_proxy *>(pointer)) < WL_POINTER_FRAME_SINCE_VERSION;
++    const QPointer<Pointer> owner(p->q);
+     p->leave(serial);
++    if (legacy && owner) {
++        Q_EMIT owner->frame();
++    }
+ }
+ 
+ void Pointer::Private::leave(uint32_t serial)
+@@ -129,13 +142,20 @@
+ {
+     auto p = reinterpret_cast<Pointer::Private *>(data);
+     Q_ASSERT(p->pointer == pointer);
++    const bool legacy = wl_proxy_get_version(reinterpret_cast<wl_proxy *>(pointer)) < WL_POINTER_FRAME_SINCE_VERSION;
++    const QPointer<Pointer> owner(p->q);
+     Q_EMIT p->q->motion(QPointF(wl_fixed_to_double(sx), wl_fixed_to_double(sy)), time);
++    if (legacy && owner) {
++        Q_EMIT owner->frame();
++    }
+ }
+ 
+ void Pointer::Private::buttonCallback(void *data, wl_pointer *pointer, uint32_t serial, uint32_t time, uint32_t button, uint32_t state)
+ {
+     auto p = reinterpret_cast<Pointer::Private *>(data);
+     Q_ASSERT(p->pointer == pointer);
++    const bool legacy = wl_proxy_get_version(reinterpret_cast<wl_proxy *>(pointer)) < WL_POINTER_FRAME_SINCE_VERSION;
++    const QPointer<Pointer> owner(p->q);
+     auto toState = [state] {
+         if (state == WL_POINTER_BUTTON_STATE_RELEASED) {
+             return ButtonState::Released;
+@@ -144,13 +164,21 @@
+         }
+     };
+     Q_EMIT p->q->buttonStateChanged(serial, time, button, toState());
++    if (legacy && owner) {
++        Q_EMIT owner->frame();
++    }
+ }
+ 
+ void Pointer::Private::axisCallback(void *data, wl_pointer *pointer, uint32_t time, uint32_t axis, wl_fixed_t value)
+ {
+     auto p = reinterpret_cast<Pointer::Private *>(data);
+     Q_ASSERT(p->pointer == pointer);
++    const bool legacy = wl_proxy_get_version(reinterpret_cast<wl_proxy *>(pointer)) < WL_POINTER_FRAME_SINCE_VERSION;
++    const QPointer<Pointer> owner(p->q);
+     Q_EMIT p->q->axisChanged(time, wlAxisToPointerAxis(axis), wl_fixed_to_double(value));
++    if (legacy && owner) {
++        Q_EMIT owner->frame();
++    }
+ }
+ 
+ void Pointer::Private::frameCallback(void *data, wl_pointer *pointer)

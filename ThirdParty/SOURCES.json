@@ -1,0 +1,31 @@
+{
+  "busybox-1.38.0.tar.bz2": {
+    "project": "BusyBox", "version": "1.38.0",
+    "url": "https://www.busybox.net/downloads/busybox-1.38.0.tar.bz2",
+    "sha256": "34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2",
+    "checksum_url": "https://www.busybox.net/downloads/busybox-1.38.0.tar.bz2.sha256",
+    "license": "GPL-2.0-only; see upstream COPYRIGHT/COPYING and per-file notices"
+  },
+  "musl-1.2.5.tar.gz": {
+    "project": "musl", "version": "1.2.5",
+    "url": "https://musl.libc.org/releases/musl-1.2.5.tar.gz",
+    "downloaded_from": "https://distfiles.alpinelinux.org/distfiles/v3.21/musl-1.2.5.tar.gz",
+    "sha256": "a9a118bbe84d8764da0ea0d28b3ab3fae8477fc7e4085d90102b8596fc7c75e4",
+    "license": "MIT; additional permissive notices in COPYRIGHT",
+    "note": "Original release archive from Alpine's official distfile mirror; musl primary hosts returned HTTP 503 during retrieval."
+  },
+  "compiler-rt-18.1.8.src.tar.xz": {
+    "project": "LLVM compiler-rt", "version": "18.1.8",
+    "url": "https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.8/compiler-rt-18.1.8.src.tar.xz",
+    "sha256": "e054e99a9c9240720616e927cb52363abbc8b4f1ef0286bad3df79ec8fdf892f",
+    "license": "Apache-2.0 WITH LLVM-exception; see LICENSE.TXT",
+    "note": "Builds generic integer/floating-point builtins plus AArch64 FP mode support; no sanitizer/runtime service is enabled."
+  },
+  "linux-headers-6.6-r1-aarch64.apk": {
+    "project": "Linux UAPI headers packaged by Alpine", "version": "6.6-r1",
+    "url": "https://dl-cdn.alpinelinux.org/alpine/v3.21/main/aarch64/linux-headers-6.6-r1.apk",
+    "sha256": "fa3a64b62ca02bbaab15a1d81f8b5b9b528eea3d80c6e1557262c60e4de48903",
+    "license": "Per-header SPDX notices, including GPL-2.0 WITH Linux-syscall-note",
+    "note": "Only the architecture-correct text headers under usr/include are extracted; package scripts and executables are never run."
+  }
+}
